@@ -1,0 +1,114 @@
+@font-face {
+    font-family: 'SUIT-Medium';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_suit@1.0/SUIT-Medium.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+*{
+    font-family: 'SUIT-Medium', sans-serif;
+}
+.maindiv
+{
+    width: 1200px;
+}
+table
+{
+    width: 100%;
+}
+.content
+{
+    width: 1100px;
+}
+.searchform
+{
+    height: 40px;
+    width: 400px;
+    border: 1px solid rgb(37, 37, 37);
+    background-color: rgb(37, 37, 37);
+    padding: 1px;
+    margin: auto;
+    margin-bottom: 10px;
+}
+.searchform >input
+{
+    font-size: 16px;
+    width: 325px;
+    padding:10px;
+    border:0px;
+    outline: none;
+    float: left;
+}
+.searchform >button
+{
+    width: 50px;
+    height:100%;
+    border: 0px;
+    background-color: rgb(37, 37, 37);
+    outline: none;
+    color: #ffffff;
+    float: right;
+}
+.alarm
+{
+    padding: 15px;
+    
+}
+.alarm > div
+{
+    width: 600px;
+    margin: auto; 
+    color:white;
+    overflow:hidden;
+}
+.alarm > div > div
+{
+    background-color:#ffffff; 
+    text-align:center;
+    margin: auto;
+    
+    height: 30px;
+    color:white;
+}
+.alarm span
+{   
+    vertical-align:middle;
+    margin-left: 20px;
+    margin-right: 20px;
+    font-size: 14px;
+}
+.alarm > div> div> span
+{
+    color: black;
+    
+}
+table
+{
+    border-spacing: 0px 1px;
+}
+th
+{
+    background-color: #F7F7F7;
+}
+td
+{
+    border-bottom: 1px solid #bcbcbc;
+}
+.editbtn
+{
+    display: inline-block;
+    padding: 0.73em;
+    font-size: 13px;
+    letter-spacing: 2px;
+    border: 1px solid #ccc;
+    vertical-align: middle;
+    cursor: default;
+    text-align: center;
+}
+select.medium
+{
+    height: 36px;
+    margin: 0;
+    padding: 0 0 0 5px;
+    border: 1px solid #ccc;
+    vertical-align: middle;
+}

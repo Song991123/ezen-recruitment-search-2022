@@ -1,0 +1,53 @@
+.maindiv
+{
+	background-color:#CDCDDB
+}
+.fmKey
+{
+	display	: inline-flex;
+	height	: 1.4rem;
+	margin	: 0.2rem;
+}
+.fmValue
+{
+	font-size		: 1rem;
+	padding			: 0.2rem;
+	border-radius	: 1rem;
+	display			: inline-block;
+	margin			: 0;
+	font-weight		: 600;
+	line-height		: 1.42857143;
+	white-space		: nowrap;
+	vertical-align	: middle;
+	cursor			: pointer;
+	background-color:white;
+}
+
+.checkbox
+{
+	width	: 1.2rem;
+	height	: 1.2rem;
+	margin-right: 0.6rem;
+}
+
+.R50	{ width : 50rem;	}
+.R40	{ width : 40rem;	}
+.R30	{ width : 30rem;	}
+.R20	{ width : 20rem;	}
+.R15	{ width : 15rem;	}
+.R10	{ width : 10rem;	}
+.R08	{ width : 8rem;		}
+.R06	{ width : 6rem;		}
+.R05	{ width : 5rem;		}
+.R04	{ width : 4rem;		}
+.R03	{ width : 3rem;		}
+
+.PL1		{ padding-left	: 1rem; }
+.ML1		{ margin-left	: 1rem; }
+
+.line {
+	/* height			: 2.5rem; */
+	padding-bottom	: 0.6rem;
+	margin-bottom	: 1rem;
+	border-bottom	: 1px solid #bcbcbc;
+}

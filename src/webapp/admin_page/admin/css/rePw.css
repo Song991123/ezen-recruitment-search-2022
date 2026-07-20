@@ -1,0 +1,20 @@
+.head-popup
+{
+    font-size:20px;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+.RePw
+{
+	width:22rem;
+	margin: 10px 0 0 0;
+}
+.RePw input
+{
+    margin-bottom:5px;
+}
+.RePw input::placeholder
+{
+    color:#D5D5D5;
+    font-weight: normal;
+}

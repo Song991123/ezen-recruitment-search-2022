@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="utf-8">
+	<title>이젠아카데미</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no">
+	<link rel="shortcut icon" href="./login_files/favicon.ico" type="image/x-icon">
+	<link rel="stylesheet" href="./login_files/member.min.css?220517">
+	<link rel="stylesheet" href="./login_files/layout.css">
+	<link rel="stylesheet" href="./login_files/magnific-popup.min.css"><!-- 1.1.0 -->
+	<script type="text/javascript" src="./login_files/jquery.min.js"></script><!-- 1.12.4 -->
+	<script type="text/javascript" src="./login_files/plugin.min.js"></script>
+	<script type="text/javascript" src="./login_files/common.js"></script>
+	<script type="text/javascript" src="./login_files/common_validate.js"></script>
+	<script type="text/javascript" src="./login_files/ezen.js"></script>
+	<script>
+		$(function(){
+			Application.initWbInput();
+		});
+	</script>
+</head>
+<body>
+	<div class="common-member-ezen">
+		<header>
+			<h1 align="center" style="margin-bottom: 25px;">
+				<img src="./image/common-logo-member_new.png" style="width:208px;">
+			</h1>
+		</header>
+		<section>
+			<h2 class="sr-only">이젠아카데미 통합 로그인</h2>
+			<aside id="login">
+				<form id="fmLogin" name="fmLogin" method="post" action="./loginok.jsp" class="_targetIframe" >
+					<fieldset>
+						<div class="login-form">
+							<h2 class="login-title font-en text-center">MEMBER <strong>LOGIN</strong></h2>
+							<p class="sub-text">허가된 사용자만을 위한 로그인 전용 서비스입니다. </p>
+							<div class="wb-input">
+								<div class="col-label">
+									<label for="login-user-id">아이디<span class="req">*</span></label>
+								</div>
+								<div class="col-input">
+									<input id="login-user-id" name="user_id" type="text" class="form-control __required" data-field-name="아이디" value="">
+								</div>
+							</div>
+							<div class="wb-input">
+								<div class="col-label">
+									<label for="login-user-pw">비밀번호<span class="req">*</span></label>
+								</div>
+								<div class="col-input">
+									<input id="login-user-pw" name="user_pw" type="password" class="form-control __required" data-field-name="비밀번호" value="">
+								</div>
+							</div>
+							<div class="find-link MT10">
+								<label class="control control--checkbox">아이디 저장<input type="checkbox" name="remember_id" value="Y"><span class="control__indicator"></span></label>
+							</div>
+							<div class="text-center MT20">
+								<!-- <button type="submit" class="btn round-primary large btn-block">로그인</button> -->
+								<!-- <a href="../index.jsp"> -->
+									<button type="submit" class="btn round-primary large btn-block">로그인</button>
+								<!-- </a> -->
+							</div>
+						</div>
+					</fieldset>
+				</form>
+			</aside>
+		</section>
+		<footer>
+			<p class="copyright font-en">Copyright by <span>EZEN.</span> All rights reserved.</p>
+		</footer>
+		<div id="ajaxLoading"><div class="ezen-spinner"><span class="spinner"></span></div><div class="inner-overlay"></div></div>
+	<div id="floatingAlertLayer" class="float-layer hide" role="dialog">
+		<div class="inner">
+			<div class="message"></div>
+			<div class="btn-area"><a href="javascript:;" class="btn-close">확인</a></div>
+		</div>
+		<div class="inner-overlay"></div>
+	</div>
+	<div id="floatingConfirmLayer" class="float-layer hide" role="dialog">
+		<div class="inner">
+			<div class="message"></div>
+			<div class="btn-area">
+				<a href="javascript:;" class="btn-cancel">아니오</a>
+				<a href="javascript:;" class="btn-confirm">예</a>
+			</div>
+		</div>
+		<div class="inner-overlay"></div>
+	</div>
+	</div>
+
+</body></html>

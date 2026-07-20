@@ -1,0 +1,210 @@
+@charset "UTF-8";
+/* 구글 오픈 폰트 나눔 고딕 */
+@import url('https://fonts.googleapis.com/css?family=Nanum+Gothic:400');
+
+@font-face {
+	font-family: 'SUIT-Medium';
+	src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_suit@1.0/SUIT-Medium.woff2') format('woff2');
+	font-weight: normal;
+	font-style: normal;
+}
+/* 전체 */
+* {
+	margin			: 0rem;
+	padding			: 0rem;
+	border-collapse	: collapse;
+	font-family: 'SUIT-Medium', sans-serif;
+}
+
+/* 스크롤바 숨김 */
+html, body{ overflow : hidden; }
+
+/* 링크 스타일 */
+a 			{ text-decoration	: none;	    }
+a:hover 	{ font-weight		: bolder;	
+			  text-decoration: underline;	}
+a:active 	{ font-weight		: bolder;	}
+a:visited 	{ font-weight		: bolder;	}
+
+.paging		   { font-weight		: normal;   
+				 color:#000000;					}
+.paging:hover  { text-decoration    : none;     }
+
+/* a:hover 	{ font-weight: bold; 	color: red; 	border-bottom: 1px solid red; } */
+
+/* 버튼 높이 설정 */
+.btn {
+	font-size		: 1rem;
+	height			: 1.2rem;
+	padding			: 0.4rem;
+	border-radius	: 0.4rem;
+	display			: inline-block;
+}
+
+/* 박스 */
+.bx {
+	padding			: 1rem;
+	margin			: 0.2rem;
+	border-radius	: 0.4rem;
+	display			: inline-block;
+}
+.iconX {
+	font-size	: 1rem;
+	font-weight	: 600;
+}
+
+/* 버튼 & 박스 색상 설정 */
+/* 녹색 */ .grn		{ color	: #1a4311;	background-color	: #accea4;	}
+/* 청색 */ .bl		{ color	: #0f405d;	background-color	: #8bb3cb;	}
+/* 주황 */ .yl		{ color	: #b45e05;	background-color	: #f9ca99;	}
+/* 적색 */ .rd		{ color	: #771722;	background-color	: #d999a0;	}
+/* 회색 */ .gray	{ color	: white;	background-color	: gray;	}
+/* 은색 */ .sl		{ color	: gray;	background-color	: silver;	}
+/* 흰색 */ .wh		{ color	: gray;	background-color	: white;	}
+/* 흰색 */ .whbk	{ color	: black;	background-color	: white;	}
+
+/* 이젠 버튼 */
+.ezen {
+	display: inline-block;
+	padding: 6px 12px;
+	margin-bottom: 0;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 1.42857143;
+	text-align: center;
+	white-space: nowrap;
+	vertical-align: middle;
+	cursor: pointer;
+	background-color:transparent;
+	border-radius: 25px;
+}
+/* .ezen:hover {
+	outline:none !important;
+	outline-width: 0 !important;
+	box-shadow: none;
+	-moz-box-shadow: none;
+	-webkit-box-shadow: none;
+} */
+/* 이젠 버튼 그린 */
+.green {
+	background-color : #006955;
+	border:1px solid #006955;
+	color:#fff;
+}
+.green:hover {
+	background-color : #00362c;
+	border:1px solid #00362c;
+}
+/* 이젠 버튼 블랙 */
+.black {
+	background-color: #000;
+	border:1px solid #000;
+	color:#fff;
+}
+.black:hover {
+	opacity: 0.85;
+}
+.silver {
+	background-color: silver;
+	border:1px solid gray;
+	color: #232329;
+}
+.silver:hover {
+	background-color: white;
+}
+.white {
+	background-color: white;
+	border:1px solid white;
+	color: #232329;
+}
+.white:hover {
+	background-color: silver;
+}
+
+/* 가로세로 중앙 정렬 */
+.CM { align-items : center; text-align : center; vertical-align : middle; }
+/* 가로 중앙 정렬 */
+.CT { text-align : center;	}
+/* 세로 중앙 정렬 */
+.MD { vertical-align : middle; }
+/* 오른쪽 정렬 */
+.RT { text-align : right;	}
+/* 왼쪽 정렬 */
+.LF { text-align : left;	}
+
+/* 리스트 꾸밈 삭제 */
+ul	{ margin : 0.4rem; list-style : none; }
+/* 리스트 크기 설정 */
+li	{ margin : 0.4rem; font-size : 1rem; }
+
+/* 리스트 마우스 오버용 설정 */
+.sMenu>ul>li>ul			{ display			: none;			margin-left	: 1rem;	}
+.sMenu>ul>li:hover>ul	{ display			: inline-block;							}
+.sMenu>ul>li:hover>span	{ background-color	: #006955;	color	: white;		font-weight	: 600; }
+.sMenu>ul>li>ul>a>li:hover{ background-color	: #006955;	color	: white;		font-weight	: 600; }
+
+/* 변수 선언 */
+:root {
+/* 헤더 높이 */
+	--head	: 3rem;
+/* 사이드 넓이 */
+	--side	: 8rem;
+	--main	: calc(100vw		-	var(--side));
+	--mBX	: calc(var(--main)	-	2rem);
+	--mBXBX	: calc(var(--mBX)	-	2rem);
+}
+
+/* 헤더 설정 */
+.head{
+	height			: var(--head);
+	background		: rgb(37, 37, 37);
+	display			: flex;
+	border-bottom	: silver solid 1px;
+}
+
+/* 헤더에 로고 가로 길이 */
+.head>.logo	 { width	 : var(--side);									 }
+.head>.title { font-size : 1.2rem;	 margin-left: 9rem;	 color:white;	 }
+.head>span	 { font-size : 1rem;	 position: absolute; 				 }
+
+/* 사이드 설정 */
+.side{
+	width		: var(--side);
+	height		: calc(100vh - var(--head));
+	height		: calc(var(--vh, 1vh)*100 - var(--head));
+	float		: left;
+	left		: 0rem;
+	top			: var(--head);
+	background	: linear-gradient(white 90%,#eefbff);
+}
+
+/* 메인 컨텐트 설정 */
+.main{
+	width				: var(--main);
+	height				: calc(100vh - var(--head));
+	height				: calc(var(--vh, 1vh)*100 - var(--head));
+	overflow			: auto;
+	position			: absolute;
+	left				: var(--side);
+	top					: var(--head);
+	border				: solid 1px silver;
+	/* background-color	: silver; */
+	background	: linear-gradient(silver 70%, gray);
+}
+.mBX{
+	width				: var(--mBX);
+}
+.mBXBX{
+	width				: var(--mBXBX);
+}
+
+tr{
+	height: 2rem;
+	padding-top: 0.6rem;
+	padding-bottom: 0.6rem;
+}
+td{
+	height: 2rem;
+	padding-top: 0.6rem;
+	padding-bottom: 0.6rem;
+}

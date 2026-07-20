@@ -1,0 +1,28 @@
+# Eclipse / IDE
+.classpath
+.project
+.settings/
+.metadata/
+
+# Java / Tomcat build output
+bin/
+build/
+target/
+out/
+Servers/
+*.class
+*.war
+
+# Local configuration and logs
+.env
+*.log
+*.tmp
+
+# Legacy metadata and local uploads
+.svn/
+upload/
+
+# OS
+.DS_Store
+Thumbs.db
+
